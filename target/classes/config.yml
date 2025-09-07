@@ -1,0 +1,26 @@
+cooldown-seconds: 120
+warmup-seconds: 3
+cancel-on-damage: true
+consume-on-use: false
+
+# Visual Effects Configuration
+visual-effects:
+  enabled: true
+  particle-density: 1.0  # Multiplier for particle count (0.5 = half, 2.0 = double)
+  show-compass: true     # Show compass pointing to bound location
+  show-distance: true    # Show distance in action bar
+  portal-effects: true   # Dramatic portal effects during teleportation
+  spiral-effects: true   # Spiral particle effects during warmup
+  glow-effects: true     # Pulsing glow around bound stones
+
+messages:
+  bound: "<green>Recall Stone bound to %world% x %x% y %y% z %z%"
+  no-bind: "<red>This Recall Stone is not bound"
+  warmup: "<gray>Charging %seconds%s"
+  teleported: "<green>Recalled"
+  cooling: "<red>Cooldown %seconds%s remaining"
+  canceled: "<red>Canceled"
+
+titles:
+  warmup: "Recall charging"
+  teleported: "Recall"

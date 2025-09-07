@@ -1,0 +1,20 @@
+name: RecallStone
+version: 1.0.0
+main: dev.timo.recallstone.RecallStonePlugin
+api-version: 1.21
+author: Timo
+description: A craftable teleport item that binds to locations and recalls players back
+
+commands:
+  recall:
+    description: Shows binding information for held Recall Stone or displays help
+    usage: /recall
+    permission: recallstone.use
+
+permissions:
+  recallstone.use:
+    description: Allows using Recall Stone items
+    default: true
+  recallstone.give:
+    description: Allows giving Recall Stone items to players
+    default: "op"
